@@ -1,0 +1,77 @@
+.elemPages .todoContainer {
+    height: 70%;
+    width: 100%;
+    margin-top: 20px;
+    background-color: var(--tri);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.elemPages h1 {
+    font-size: 70px;
+}
+
+.elemPages .todoListPage {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.elemPages .todoContainer .addTodo {
+    background-color: var(--pri);
+    width: 35%;
+    height: 100%;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.elemPages .todoContainer .addTodo form {
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+
+.elemPages .todoContainer .addTodo form input {
+    background-color: var(--sec);
+    color: white;
+    font-size: 30px;
+    width: 97%;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    margin: 15px;
+}
+
+.elemPages .todoContainer .addTodo form textarea {
+    background-color: var(--sec);
+    color: white;
+    font-size: 30px;
+    width: 97%;
+    height: 400px;
+    padding: 10px;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    margin: 15px;
+}
+
+.elemPages .todoContainer .addTodo form .todoBtn {
+    background-color: var(--sec);
+    color: white;
+    font-size: 30px;
+    width: 97%;
+    padding: 10px;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    margin: 15px;
+    transition: all ease 0.4;
+}
+
+.elemPages .todoContainer .addTodo form button:active {
+    scale: 0.97;
+}
